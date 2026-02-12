@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - {{ confession.author_name }} - LoveHub{% endblock %}
+
+{% block body %}
+<div class="dashboard-page">
+    <div class="particles" id="particles"></div>
+    <a href="/" class="back-link">← Accueil</a>
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h1>Dashboard <span class="highlight">{{ confession.author_name }}</span></h1>
+            <p class="confession-id-label">Confession #{{ confession.id }}</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <!-- Stats -->
+            <div class="dash-card stats-card">
+                <h3>Statistiques</h3>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="stat-value">{{ confession.view_count }}</span>
+                        <span class="stat-label">Vues</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">{{ responses|length }}</span>
+                        <span class="stat-label">Réponses</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">{{ responses|selectattr('accepted', 'equalto', 1)|list|length }}</span>
+                        <span class="stat-label">Acceptées</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Link -->
+            <div class="dash-card link-card">
+                <h3>Lien de partage</h3>
+                <div class="link-box">
+                    <input type="text" value="{{ request.host_url }}confession/{{ confession.id }}" readonly id="shareLink">
+                    <button onclick="navigator.clipboard.writeText(document.getElementById('shareLink').value); this.textContent='Copié !'; setTimeout(()=>this.textContent='Copier',2000)" class="btn-copy">Copier</button>
+                </div>
+            </div>
+
+            <!-- Notifications -->
+            <div class="dash-card notif-card">
+                <h3>Notifications</h3>
+                {% if notifications %}
+                <ul class="notif-list">
+                    {% for n in notifications %}
+                    <li class="notif-item {% if not n.is_read %}unread{% endif %}">
+                        <span class="notif-msg">{{ n.message }}</span>
+                        <span class="notif-date">{{ n.created_at[:16].replace('T', ' à ') }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% else %}
+                <p class="empty-state">Aucune notification pour le moment. Partage ton lien ! 💕</p>
+                {% endif %}
+            </div>
+
+            <!-- Responses -->
+            <div class="dash-card responses-card">
+                <h3>Réponses reçues</h3>
+                {% if responses %}
+                <ul class="response-list">
+                    {% for r in responses %}
+                    <li class="response-item {{ 'accepted' if r.accepted else 'rejected' }}">
+                        <span class="response-status">{{ '💚 Acceptée' if r.accepted else '🤍 Déclinée' }}</span>
+                        {% if not r.accepted %}
+                        <span class="reject-info">({{ r.reject_clicks }} tentatives de refus)</span>
+                        {% endif %}
+                        <span class="response-date">{{ r.responded_at[:16].replace('T', ' à ') }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% else %}
+                <p class="empty-state">En attente d'une réponse… patience ! ✨</p>
+                {% endif %}
+            </div>
+
+            <!-- Preview -->
+            <div class="dash-card preview-card">
+                <h3>Aperçu de ta confession</h3>
+                <div class="preview-content">
+                    <p><strong>Intro :</strong> {{ confession.intro_message }}</p>
+                    <div class="preview-messages">
+                        {% for msg in confession.messages %}
+                        <p class="preview-msg">{{ loop.index }}. {{ msg }}</p>
+                        {% endfor %}
+                    </div>
+                    <p><strong>Message final :</strong> {{ confession.final_message }}</p>
+                    {% if confession.images %}
+                    <div class="preview-images">
+                        {% for img in confession.images %}
+                        <img src="/static/uploads/{{ img }}" alt="" class="preview-thumb">
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/particles.js') }}"></script>
+{% endblock %}

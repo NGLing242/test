@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}LoveHub - Confession Interactive{% endblock %}
+
+{% block body %}
+<div class="landing-page">
+    <div class="particles" id="particles"></div>
+    <div class="landing-content">
+        <div class="logo-area">
+            <div class="heart-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </div>
+            <h1 class="brand">LoveHub</h1>
+            <p class="tagline">Confession Interactive</p>
+        </div>
+        <div class="landing-hero">
+            <h2 class="hero-title">Avoue tes sentiments<br><span class="highlight">avec élégance</span></h2>
+            <p class="hero-desc">Crée un lien unique, partage-le avec la personne qui compte. Laisse les mots faire le reste.</p>
+            <a href="/create" class="btn-primary btn-glow">
+                <span>Créer ma confession</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">✍️</div>
+                <h3>Écris ton cœur</h3>
+                <p>Des messages personnalisés ou générés automatiquement</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔗</div>
+                <h3>Partage un lien</h3>
+                <p>Un lien unique, intime et personnel</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💌</div>
+                <h3>Reçois la réponse</h3>
+                <p>Suis la réaction en temps réel sur ton dashboard</p>
+            </div>
+        </div>
+    </div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/particles.js') }}"></script>
+{% endblock %}

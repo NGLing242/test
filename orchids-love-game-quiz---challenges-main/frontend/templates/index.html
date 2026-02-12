@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Game — LoveHub</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="logo">
+                <span class="heart">♥</span> Love Game
+                <span class="subtitle">by LoveHub</span>
+            </div>
+        </header>
+        <main class="hero">
+            <h1>Testez votre complicité de couple</h1>
+            <p class="hero-text">Créez un quiz personnalisé, partagez-le avec votre partenaire et découvrez votre score de compatibilité !</p>
+            <div class="hero-features">
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Créez</h3>
+                    <p>Questions personnalisées ou générées automatiquement</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Partagez</h3>
+                    <p>Envoyez le lien unique à votre partenaire</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💕</div>
+                    <h3>Découvrez</h3>
+                    <p>Score de compatibilité et défis couple</p>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="/create" class="btn btn-primary btn-lg">Créer un Quiz</a>
+                <div class="join-section">
+                    <p>Vous avez reçu un code ?</p>
+                    <div class="join-form">
+                        <input type="text" id="joinCode" placeholder="Code du quiz" maxlength="8">
+                        <button class="btn btn-secondary" onclick="joinQuiz()">Rejoindre</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        function joinQuiz() {
+            const code = document.getElementById('joinCode').value.trim();
+            if (code) {
+                window.location.href = '/quiz/' + code;
+            }
+        }
+        document.getElementById('joinCode').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') joinQuiz();
+        });
+    </script>
+</body>
+</html>

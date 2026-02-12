@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats — Love Game</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <a href="/" class="logo">
+                <span class="heart">♥</span> Love Game
+            </a>
+        </header>
+        <main class="container">
+            <div id="resultsContent" class="results">
+                <div class="results-header">
+                    <div class="score-circle">
+                        <svg viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="#f0e4f7" stroke-width="10"/>
+                            <circle id="scoreArc" cx="60" cy="60" r="54" fill="none" stroke="#e91e8c" stroke-width="10"
+                                stroke-dasharray="339.29" stroke-dashoffset="339.29" stroke-linecap="round"
+                                transform="rotate(-90 60 60)"/>
+                        </svg>
+                        <div class="score-text">
+                            <span id="scoreValue">0</span>%
+                        </div>
+                    </div>
+                    <h2>Score de compatibilité</h2>
+                    <p id="scoreMessage"></p>
+                </div>
+
+                <div class="comparison-section">
+                    <h3>Comparaison des réponses</h3>
+                    <div id="comparisonList" class="comparison-list"></div>
+                </div>
+
+                <div class="challenges-section">
+                    <h3>💪 Vos défis couple</h3>
+                    <p class="challenges-desc">Relevez ces défis pour renforcer votre complicité !</p>
+                    <div id="challengesList" class="challenges-list"></div>
+                </div>
+
+                <div class="results-actions">
+                    <a href="/" class="btn btn-primary">Créer mon propre quiz</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        const PARTICIPATION_ID = "{{ participation_id }}";
+    </script>
+    <script src="/static/js/results.js"></script>
+</body>
+</html>

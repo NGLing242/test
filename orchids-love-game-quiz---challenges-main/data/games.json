@@ -1,0 +1,236 @@
+[
+  {
+    "author_name": "Marie",
+    "partner_name": "Thomas",
+    "questions": [
+      {
+        "text": "O\u00f9 \u00e9tait votre premier baiser ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "311314c5b0f3"
+      },
+      {
+        "text": "Quel a \u00e9t\u00e9 votre premier fou rire ensemble ?",
+        "category": "fun",
+        "type": "open",
+        "id": "c2343653bcb7"
+      },
+      {
+        "text": "Quel est votre souvenir le plus marquant ensemble ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "e562f01d8c58"
+      },
+      {
+        "text": "\u00c0 quel moment l'amour est devenu \u00e9vident pour toi ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "fa733d37b63f"
+      },
+      {
+        "text": "Quelle est la chanson qui vous repr\u00e9sente le mieux ?",
+        "category": "fun",
+        "type": "open",
+        "id": "16ed6b24a10d"
+      },
+      {
+        "text": "Quel plat cuisine ton/ta partenaire le mieux ?",
+        "category": "fun",
+        "type": "open",
+        "id": "9b479899179a"
+      },
+      {
+        "text": "Quelle est la plus grande peur de ton/ta partenaire ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "3d3771b6267b"
+      },
+      {
+        "text": "Quel est le r\u00eave de voyage de ton/ta partenaire ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "4f40e2f62623"
+      },
+      {
+        "text": "Quelle est la qualit\u00e9 que tu pr\u00e9f\u00e8res chez ton/ta partenaire ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "be21cdce4de6"
+      },
+      {
+        "text": "Quel est votre film ou s\u00e9rie pr\u00e9f\u00e9r\u00e9(e) \u00e0 regarder ensemble ?",
+        "category": "fun",
+        "type": "open",
+        "id": "e126a55d68a1"
+      },
+      {
+        "text": "Quel surnom donnes-tu \u00e0 ton/ta partenaire ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "551810a09221"
+      },
+      {
+        "text": "Quel est le talent cach\u00e9 de ton/ta partenaire ?",
+        "category": "fun",
+        "type": "open",
+        "id": "8801f332271e"
+      },
+      {
+        "text": "Quel est notre restaurant pr\u00e9f\u00e9r\u00e9 ?",
+        "category": "fun",
+        "type": "open",
+        "id": "dc2bcc50e263"
+      },
+      {
+        "text": "Si ton/ta partenaire \u00e9tait un animal, lequel serait-il/elle ?",
+        "category": "fun",
+        "type": "open",
+        "id": "8eb7b1ae0f78"
+      },
+      {
+        "text": "Si vous pouviez revivre un seul moment ensemble, lequel serait-ce ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "01824868e033"
+      },
+      {
+        "text": "Quel est le plus beau cadeau que tu aies re\u00e7u de ton/ta partenaire ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "bc4199ee4c2a"
+      }
+    ],
+    "author_answers": {
+      "311314c5b0f3": "Paris, Tour Eiffel",
+      "c2343653bcb7": "Paris, Tour Eiffel",
+      "e562f01d8c58": "Paris, Tour Eiffel",
+      "fa733d37b63f": "Paris, Tour Eiffel",
+      "16ed6b24a10d": "Paris, Tour Eiffel",
+      "9b479899179a": "Paris, Tour Eiffel",
+      "3d3771b6267b": "Paris, Tour Eiffel",
+      "4f40e2f62623": "Paris, Tour Eiffel",
+      "be21cdce4de6": "Paris, Tour Eiffel",
+      "e126a55d68a1": "Paris, Tour Eiffel",
+      "551810a09221": "Paris, Tour Eiffel",
+      "8801f332271e": "Paris, Tour Eiffel",
+      "dc2bcc50e263": "Paris, Tour Eiffel"
+    },
+    "status": "active",
+    "id": "6af42a7dbff3",
+    "created_at": "2026-02-12T21:24:54.722834",
+    "share_code": "65465312"
+  },
+  {
+    "author_name": "Julie",
+    "partner_name": "Alex",
+    "questions": [
+      {
+        "text": "O\u00f9 \u00e9tait votre premier baiser ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "fc889e343c0f"
+      },
+      {
+        "text": "Quel a \u00e9t\u00e9 votre premier fou rire ensemble ?",
+        "category": "fun",
+        "type": "open",
+        "id": "d39eb7df596d"
+      },
+      {
+        "text": "Quel est votre souvenir le plus marquant ensemble ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "64a04f5cef94"
+      },
+      {
+        "text": "\u00c0 quel moment l'amour est devenu \u00e9vident pour toi ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "028894cf78d0"
+      },
+      {
+        "text": "Quelle est la chanson qui vous repr\u00e9sente le mieux ?",
+        "category": "fun",
+        "type": "open",
+        "id": "7253f266b06c"
+      },
+      {
+        "text": "Quel plat cuisine ton/ta partenaire le mieux ?",
+        "category": "fun",
+        "type": "open",
+        "id": "6ed0efe21ab5"
+      },
+      {
+        "text": "Quelle est la plus grande peur de ton/ta partenaire ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "3086134516a6"
+      },
+      {
+        "text": "Quel est le r\u00eave de voyage de ton/ta partenaire ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "28e0d03a9b72"
+      },
+      {
+        "text": "Quelle est la qualit\u00e9 que tu pr\u00e9f\u00e8res chez ton/ta partenaire ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "c0b74f8787bf"
+      },
+      {
+        "text": "Quel est votre film ou s\u00e9rie pr\u00e9f\u00e9r\u00e9(e) \u00e0 regarder ensemble ?",
+        "category": "fun",
+        "type": "open",
+        "id": "41d9084828d4"
+      },
+      {
+        "text": "Quel surnom donnes-tu \u00e0 ton/ta partenaire ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "18c8392c4ea5"
+      },
+      {
+        "text": "Quel est le talent cach\u00e9 de ton/ta partenaire ?",
+        "category": "fun",
+        "type": "open",
+        "id": "40e1956ac5f7"
+      },
+      {
+        "text": "Si vous pouviez revivre un seul moment ensemble, lequel serait-ce ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "42b990d21942"
+      },
+      {
+        "text": "Si ton/ta partenaire \u00e9tait un animal, lequel serait-il/elle ?",
+        "category": "fun",
+        "type": "open",
+        "id": "017eb832ec97"
+      },
+      {
+        "text": "Quel est le plus beau cadeau que tu aies re\u00e7u de ton/ta partenaire ?",
+        "category": "romantic",
+        "type": "open",
+        "id": "cd04580f6e54"
+      },
+      {
+        "text": "Quel est le meilleur conseil que ton/ta partenaire t'a donn\u00e9 ?",
+        "category": "emotional",
+        "type": "open",
+        "id": "5de68778c0b6"
+      },
+      {
+        "text": "Quel est le d\u00e9faut de ton/ta partenaire que tu trouves adorable ?",
+        "category": "fun",
+        "type": "open",
+        "id": "47f5e1ffd344"
+      }
+    ],
+    "author_answers": {},
+    "status": "active",
+    "id": "e5d593b6210e",
+    "created_at": "2026-02-12T21:24:54.991996",
+    "share_code": "130099ce"
+  }
+]

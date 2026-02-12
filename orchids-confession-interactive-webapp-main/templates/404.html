@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Page introuvable - LoveHub{% endblock %}
+{% block body %}
+<div class="error-page">
+    <div class="particles" id="particles"></div>
+    <div class="error-content">
+        <div class="error-heart">💔</div>
+        <h1>404</h1>
+        <p>Cette confession n'existe pas ou a été supprimée.</p>
+        <a href="/" class="btn-primary">Retour à l'accueil</a>
+    </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/particles.js') }}"></script>
+{% endblock %}

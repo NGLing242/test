@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Confession pour {{ confession.recipient_name or 'toi' }} - LoveHub{% endblock %}
+
+{% block head %}
+<meta property="og:title" content="Quelqu'un a une confession pour toi 💕">
+<meta property="og:description" content="Ouvre ce lien pour découvrir un message spécial…">
+{% endblock %}
+
+{% block body %}
+<div class="confession-page {% if confession.images %}has-images{% endif %}" id="confessionPage">
+
+    {% if confession.images %}
+    <div class="confession-bg-images">
+        {% for img in confession.images %}
+        <div class="bg-image-layer" data-index="{{ loop.index0 }}" style="background-image: url('/static/uploads/{{ img }}')"></div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="confession-overlay"></div>
+
+    <!-- Intro screen -->
+    <section class="confession-section confession-intro active" id="introSection">
+        <div class="confession-inner">
+            <div class="intro-heart-anim">
+                <div class="pulse-heart"></div>
+            </div>
+            <p class="intro-text" id="introText">{{ confession.intro_message }}</p>
+            {% if confession.recipient_name %}
+            <p class="recipient-name">Pour toi, <span class="highlight">{{ confession.recipient_name }}</span></p>
+            {% endif %}
+            <button class="btn-confession-next btn-glow" onclick="nextSection()">
+                <span>Continuer</span>
+            </button>
+            <p class="from-text">De la part de <strong>{{ confession.author_name }}</strong></p>
+        </div>
+    </section>
+
+    <!-- Message sections -->
+    {% for msg in confession.messages %}
+    <section class="confession-section confession-message" id="msgSection{{ loop.index0 }}" data-index="{{ loop.index0 }}">
+        <div class="confession-inner">
+            {% if confession.images and loop.index0 < confession.images|length %}
+            <div class="message-image parallax-img">
+                <img src="/static/uploads/{{ confession.images[loop.index0] }}" alt="" loading="lazy">
+            </div>
+            {% endif %}
+            <div class="message-bubble">
+                <p class="message-text typewriter" data-text="{{ msg }}"></p>
+            </div>
+            <div class="message-progress">
+                <span>{{ loop.index }} / {{ confession.messages|length }}</span>
+                <div class="progress-bar"><div class="progress-fill" style="width: {{ (loop.index / confession.messages|length) * 100 }}%"></div></div>
+            </div>
+            <button class="btn-confession-next" onclick="nextSection()">
+                <span>{{ 'Continuer' if not loop.last else 'Voir le message final' }}</span>
+            </button>
+        </div>
+    </section>
+    {% endfor %}
+
+    <!-- Final section -->
+    <section class="confession-section confession-final" id="finalSection">
+        <div class="confession-inner">
+            {% if confession.images %}
+            <div class="final-images-mosaic">
+                {% for img in confession.images[:4] %}
+                <div class="mosaic-item"><img src="/static/uploads/{{ img }}" alt="" loading="lazy"></div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            <div class="final-message-box">
+                <div class="quote-mark">"</div>
+                <p class="final-text typewriter" data-text="{{ confession.final_message }}"></p>
+                <p class="final-author">— {{ confession.author_name }}</p>
+            </div>
+            <div class="response-buttons" id="responseButtons">
+                <button class="btn-accept btn-glow" onclick="acceptConfession()">
+                    <span>J'accepte 💚</span>
+                </button>
+                <button class="btn-reject" id="rejectBtn" onclick="rejectConfession()">
+                    <span id="rejectText">Je n'accepte pas</span>
+                </button>
+            </div>
+            <div class="reject-message" id="rejectMessage"></div>
+            <div class="response-sent" id="responseSent" style="display:none;">
+                <div class="response-icon"></div>
+                <p class="response-text"></p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script>
+    const CONFESSION_ID = "{{ confession.id }}";
+    const REJECT_RESPONSES = {{ reject_responses | tojson }};
+    const TOTAL_SECTIONS = {{ confession.messages|length }} + 2;
+    const HAS_IMAGES = {{ 'true' if confession.images else 'false' }};
+</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/confession.js') }}"></script>
+{% endblock %}

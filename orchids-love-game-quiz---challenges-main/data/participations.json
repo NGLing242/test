@@ -1,0 +1,137 @@
+[
+  {
+    "game_id": "6af42a7dbff3",
+    "participant_name": "Thomas",
+    "answers": {
+      "311314c5b0f3": "Paris, Tour Eiffel",
+      "c2343653bcb7": "Paris, Tour Eiffel",
+      "e562f01d8c58": "Paris, Tour Eiffel",
+      "fa733d37b63f": "Paris, Tour Eiffel",
+      "16ed6b24a10d": "Paris, Tour Eiffel",
+      "9b479899179a": "Paris, Tour Eiffel",
+      "3d3771b6267b": "Paris, Tour Eiffel",
+      "4f40e2f62623": "Paris, Tour Eiffel",
+      "be21cdce4de6": "Paris, Tour Eiffel",
+      "e126a55d68a1": "Paris, Tour Eiffel",
+      "551810a09221": "Paris, Tour Eiffel",
+      "8801f332271e": "Paris, Tour Eiffel",
+      "dc2bcc50e263": "Paris, Tour Eiffel"
+    },
+    "score": 100,
+    "details": [
+      {
+        "question": "O\u00f9 \u00e9tait votre premier baiser ?",
+        "question_id": "311314c5b0f3",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel a \u00e9t\u00e9 votre premier fou rire ensemble ?",
+        "question_id": "c2343653bcb7",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel est votre souvenir le plus marquant ensemble ?",
+        "question_id": "e562f01d8c58",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "\u00c0 quel moment l'amour est devenu \u00e9vident pour toi ?",
+        "question_id": "fa733d37b63f",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quelle est la chanson qui vous repr\u00e9sente le mieux ?",
+        "question_id": "16ed6b24a10d",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel plat cuisine ton/ta partenaire le mieux ?",
+        "question_id": "9b479899179a",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quelle est la plus grande peur de ton/ta partenaire ?",
+        "question_id": "3d3771b6267b",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel est le r\u00eave de voyage de ton/ta partenaire ?",
+        "question_id": "4f40e2f62623",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quelle est la qualit\u00e9 que tu pr\u00e9f\u00e8res chez ton/ta partenaire ?",
+        "question_id": "be21cdce4de6",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel est votre film ou s\u00e9rie pr\u00e9f\u00e9r\u00e9(e) \u00e0 regarder ensemble ?",
+        "question_id": "e126a55d68a1",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel surnom donnes-tu \u00e0 ton/ta partenaire ?",
+        "question_id": "551810a09221",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel est le talent cach\u00e9 de ton/ta partenaire ?",
+        "question_id": "8801f332271e",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      },
+      {
+        "question": "Quel est notre restaurant pr\u00e9f\u00e9r\u00e9 ?",
+        "question_id": "dc2bcc50e263",
+        "author_answer": "Paris, Tour Eiffel",
+        "participant_answer": "Paris, Tour Eiffel",
+        "similarity": 100,
+        "match": true
+      }
+    ],
+    "matched": 13,
+    "total": 13,
+    "challenges": [
+      "Pr\u00e9pare le petit-d\u00e9jeuner au lit pour ton/ta partenaire",
+      "Partagez un r\u00eave que vous n'avez jamais dit \u00e0 l'autre",
+      "Racontez-vous le moment exact o\u00f9 vous \u00eates tomb\u00e9(e) amoureux/se"
+    ],
+    "id": "9e4dbaab4aeb",
+    "created_at": "2026-02-12T21:24:54.868270"
+  }
+]

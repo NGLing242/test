@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Répondre au Quiz — Love Game</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <a href="/" class="logo">
+                <span class="heart">♥</span> Love Game
+            </a>
+        </header>
+        <main class="container">
+            <div id="quizIntro" class="quiz-intro">
+                <div class="quiz-intro-card">
+                    <div class="big-heart">💕</div>
+                    <h2 id="quizTitle">Quiz d'amour</h2>
+                    <p id="quizDesc"></p>
+                    <div class="form-group">
+                        <label>Ton prénom</label>
+                        <input type="text" id="participantName" placeholder="Ton prénom" class="input">
+                    </div>
+                    <button class="btn btn-primary btn-lg" onclick="startQuiz()">Commencer le Quiz</button>
+                </div>
+            </div>
+
+            <div id="quizPlay" style="display:none">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <span id="progressText">1/10</span>
+                </div>
+                <div id="questionCard" class="question-card">
+                    <div class="question-category" id="questionCategory"></div>
+                    <h3 id="questionText"></h3>
+                    <textarea id="answerInput" class="input textarea" placeholder="Ta réponse..." rows="3"></textarea>
+                    <div class="question-actions">
+                        <button class="btn btn-ghost" id="prevBtn" onclick="prevQuestion()" style="display:none">← Précédent</button>
+                        <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">Suivant →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="quizSubmit" style="display:none">
+                <div class="submit-card">
+                    <div class="big-heart">✨</div>
+                    <h2>Quiz terminé !</h2>
+                    <p>Tu as répondu à toutes les questions. Prêt(e) à découvrir les résultats ?</p>
+                    <button class="btn btn-primary btn-lg" onclick="submitQuiz()">💝 Voir les résultats</button>
+                </div>
+            </div>
+
+            <div id="quizError" style="display:none">
+                <div class="error-card">
+                    <h2>Quiz non trouvé</h2>
+                    <p>Ce code de quiz n'existe pas ou a expiré.</p>
+                    <a href="/" class="btn btn-primary">Retour à l'accueil</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        const QUIZ_CODE = "{{ code }}";
+    </script>
+    <script src="/static/js/quiz.js"></script>
+</body>
+</html>

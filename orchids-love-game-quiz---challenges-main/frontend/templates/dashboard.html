@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Love Game</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <a href="/" class="logo">
+                <span class="heart">♥</span> Love Game
+            </a>
+        </header>
+        <main class="container">
+            <div class="dashboard">
+                <div class="dashboard-header">
+                    <h2>📊 Dashboard du Quiz</h2>
+                    <div class="dashboard-share">
+                        <span>Code : <strong id="dashCode"></strong></span>
+                        <button class="btn btn-sm" onclick="copyCode()">Copier</button>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalParticipants">0</div>
+                        <div class="stat-label">Participants</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="avgScore">0%</div>
+                        <div class="stat-label">Score moyen</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalQuestions">0</div>
+                        <div class="stat-label">Questions</div>
+                    </div>
+                </div>
+
+                <div class="participants-section">
+                    <h3>Historique des participants</h3>
+                    <div id="participantsList" class="participants-list">
+                        <p class="empty-state">Aucun participant pour le moment. Partagez votre code !</p>
+                    </div>
+                </div>
+
+                <div class="questions-overview">
+                    <h3>Questions du quiz</h3>
+                    <div id="questionsList" class="questions-list"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        const GAME_ID = "{{ game_id }}";
+    </script>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
